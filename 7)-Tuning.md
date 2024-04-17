@@ -112,6 +112,7 @@ Bollinger Bands are used as guard two to the wave form core to identify volatili
 ## General Tuning Tips
 
 - **Backtesting**: Always test any changes in a controlled simulation environment before applying them in live trading scenarios.
+- **Lookback Period**: The lookback period should try and avoid major systemic changes in the asset. If major changes are observed, zoom out on the timeframe and see the overall impact.
 - **Regular Monitoring**: Keep an eye on the performance and adjust as needed, especially if market conditions change significantly.
 - **Indicator Interaction**: Consider how changes to one indicator might affect the performance or signals of others. Coordinated adjustments can lead to more consistent and reliable trading strategies.
 
