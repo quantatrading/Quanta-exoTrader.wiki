@@ -29,7 +29,7 @@ On a radio, adjusting the volume can help you hear the broadcast better without 
 - **Widening WT Sell/WT Buy Levels** (Decreasing sensitivity): Lowering the volume on a radio reduces the overall sensitivity, which can help drown out overwhelming static. Similarly, widening these levels in the WaveForm allows the strategy to focus only on significant market moves, reducing the likelihood of false signals from minor price changes. This setting is useful for maintaining positions during volatile conditions without being swayed by every minor movement.
 
 # Tuning Logic
-Tuning logic between TradingView and Gunbot are mirrored, the same logic is replciated in PineScript and Javascript. Below we explore some more detail in the Quanta exoTrader tuning parameters.
+Tuning logic between TradingView and Gunbot are mirrored, the same logic is replicated in PineScript and Javascript. Below we explore more detail in the Quanta exoTrader tuning parameters.
 
 ## High-Level Functionality
 Tuning involves defining combinations of signals and guards from the algorithm. By analysing these signals together, it determines the optimal time to enter or exit the market.
@@ -78,7 +78,7 @@ The WaveForm Core is the critical core algorithm for identifying potential marke
 
 ## RSI (Relative Strength Index)
 
-RSI is used as guard one to the wave form core to identify overbought or oversold conditions. The RSI used by Quanta exoTrader is not the standard RSI, its the RSI of an algorithmic output however for all purposes, it shares the same overbought and oversold conditions. Tuning this indicator involves adjusting:
+RSI is used as guard one to the WaveForm to identify overbought or oversold conditions. The RSI used by Quanta exoTrader is not the standard RSI, its the RSI of an algorithmic output however for all purposes, it shares the same overbought and oversold conditions. Tuning this indicator involves adjusting:
 
 ### Length
 - **Purpose**: The number of periods used to calculate the RSI.
@@ -95,7 +95,7 @@ RSI is used as guard one to the wave form core to identify overbought or oversol
 
 ## Bollinger Bands
 
-Bollinger Bands are used as guard two to the wave form core to identify volatility and price extremities.
+Bollinger Bands are used as guard two to the WaveForm to identify volatility and price extremities.
 
 ### Length
 - **Purpose**: The moving average length over which the bands are calculated.
