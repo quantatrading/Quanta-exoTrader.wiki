@@ -94,8 +94,6 @@ Represents the total gross volume of selling trades, reflecting the strategy's a
 - **Purpose**: To evaluate the effectiveness of market exit strategies and profit-taking.
 - **Impact**: Crucial for realising profits and managing market impact, with higher volumes indicating successful exits and market influence.
 
-## Sidebar Signals and Operational Metrics
-
 ### PS Rate
 This is an algorithmic determination of the feasibility to sell assets profitably below the break-even point.
 - **Value**: `PS Rate`
@@ -113,6 +111,8 @@ Measures the gap between the current asset price and the target price for initia
 - **Value**: `PS Distance`
 - **Purpose**: To inform traders of the proximity to price targets necessary for partial sell executions.
 - **Impact**: Aids in timely decision-making for profit-taking, optimising the timing of sells to maximise financial outcomes.
+
+## Sidebar Signals and Operational Metrics
 
 ### BAG
 Indicates if there is a sufficient quote balance available to make sell orders above the minimum volume trade size (MVTS).
