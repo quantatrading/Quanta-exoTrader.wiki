@@ -14,5 +14,5 @@
 - [Terms](https://github.com/quantatrading/Quanta-exoTrader/wiki/Terms)
 
 ## Coming Soon
-- [TradingView Backtesting]()
+- [TradingView Backtesting](https://github.com/quantatrading/Quanta-exoTrader/wiki/TradingView-Backtesting)
 - [Algorithm Visualisation](https://github.com/quantatrading/Quanta-exoTrader/wiki/Algorithm-Visualisation)

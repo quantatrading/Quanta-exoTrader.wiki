@@ -1,4 +1,4 @@
-# Important Notice on Trading Advice and Service Scope
+# Important Notice on Trading Advice, Service Scope and Liabilities
 
 ## **Risk Acknowledgment**
 Trading cryptocurrencies involves significant risk. You acknowledge that you are fully aware of and understand the risks associated with trading and are solely responsible for your actions. Remember, if you decide to invest in crypto then you should be prepared to lose all the money you have invested. More details can be found on the [Financial Conduct Authority](https://www.fca.org.uk/investsmart/investing-crypto) website or seek your local jurisdictions advice.
