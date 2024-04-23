@@ -13,6 +13,10 @@
 - [General FAQ](https://github.com/quantatrading/Quanta-exoTrader/wiki/FAQ:-General)
 - [Terms](https://github.com/quantatrading/Quanta-exoTrader/wiki/Terms)
 
+## Gunbot Trading Platform
+- [Gunbot](https://www.gunbot.com)
+- [Documentation](https://www.gunbot.com/support/docs/)
+
 ## Coming Soon
 - [TradingView Backtesting](https://github.com/quantatrading/Quanta-exoTrader/wiki/TradingView-Backtesting)
 - [Algorithm Visualisation](https://github.com/quantatrading/Quanta-exoTrader/wiki/Algorithm-Visualisation)
