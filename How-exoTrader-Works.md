@@ -18,7 +18,7 @@ In trading, managing your risk is as crucial as seeking profit. exoTrader gives 
 
 - **Safe Price Purchase**: `BUY_BELOW_BEP` ensures you only buy at prices that are below your algorithmic break-even point, helping you avoid overbuying during sudden price spikes.
 
-- **Emergency Exit**: `SELL_ALL_ASSET` is a setting that when turned on, allows you to sell all your holdings at the next profitable opportunity, useful in rapidly falling markets to prevent lost opportunities.
+- **Emergency Exit**: `SELL_ALL_ASSET` is a setting that when turned on, allows exoTrader to sell all your quote balance at the next profitable opportunity, useful in rapidly falling markets to prevent lost opportunities.
 
 ![USDTSOL Avoiding Drawdown](https://github.com/quantatrading/Quanta-exoTrader/assets/3750100/d0f9d911-217a-40ef-ad87-8969891ba53a)
 **Example where Market Trend Awareness avoided 37% drawdown (March 2024) when price experienced heavy downside.**
