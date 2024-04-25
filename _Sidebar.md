@@ -9,6 +9,10 @@
 - [Tuning exoTrader](https://github.com/quantatrading/Quanta-exoTrader/wiki/Algorithm-Tuning)
 - [exoTrader Metrics](https://github.com/quantatrading/Quanta-exoTrader/wiki/Algorithm-Metrics)
 
+## Issues & Work In Progress
+- [Raise Issue or Feature](https://github.com/quantatrading/Quanta-exoTrader/issues)
+- [View Work In Progress](https://github.com/users/quantatrading/projects/2)
+
 ## FAQ & Terms
 - [General FAQ](https://github.com/quantatrading/Quanta-exoTrader/wiki/FAQ:-General)
 - [Terms](https://github.com/quantatrading/Quanta-exoTrader/wiki/Terms)
