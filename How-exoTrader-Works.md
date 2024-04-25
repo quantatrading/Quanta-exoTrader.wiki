@@ -8,7 +8,7 @@ Think of setting up your trading strategy like setting up your new smartphone. Y
 
 - **Trading Size and Frequency**: You decide how much currency (like Bitcoin) to use for each trade. Setting a limit (`TRADE_LIMIT`) controls your risk. Choosing how often the algorithm checks the market (`PERIOD`) lets you capture opportunities at your preferred timeframe, fast markets for aggresive trading or higher timeframes for a less aggressive approach.
 
-- **Compliance and Efficiency**: To comply with exchange rules, you set a minimum trade size (`MIN_VOLUME_TO_SELL`), ensuring all your trades are valid and won't be rejected. You also avoid using outdated data (`IGNORE_TRADES_BEFORE`) that might mislead your trading decisions, keeping your strategy sharp and relevant.
+- **Compliance and Efficiency**: To comply with exchange rules, you set a minimum trade size - this the minimum value in BASE (i.e USDT) that the exchange allows (`MIN_VOLUME_TO_SELL`), ensuring all your trades are valid and won't be rejected. You also avoid using outdated data (`IGNORE_TRADES_BEFORE`) that will ensure previous trading data is not included in exoTraders calculations.
 
 ## Managing Risk with Safety Settings
 

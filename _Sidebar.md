@@ -2,7 +2,7 @@
 ## Quick Links
 - [Home](https://github.com/quantatrading/Quanta-exoTrader/wiki)
 - [Getting Started](https://github.com/quantatrading/Quanta-exoTrader/wiki/Getting-Started)
-- [How exoTrader works](https://github.com/quantatrading/Quanta-exoTrader/wiki/How-exoTrader-Works)
+- [How exoTrader Works](https://github.com/quantatrading/Quanta-exoTrader/wiki/How-exoTrader-Works)
 
 ## Detailed Resources
 - [Configuring exoTrader](https://github.com/quantatrading/Quanta-exoTrader/wiki/Configuration)
