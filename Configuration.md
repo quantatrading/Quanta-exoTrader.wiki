@@ -80,6 +80,15 @@ The order handling section provides configurations for managing order execution 
   - **Purpose**: Determines whether to cancel all open orders after the signal window closes, preventing stale orders from affecting new trading cycles.
   - **Impact**: Enabling order kill ensures that open orders are canceled after the signal window closes, preventing them from being executed at outdated prices. Disabling order kill allows open orders to remain active between signal windows, potentially resulting in orders being executed at less favorable prices when the next signal window opens.
 
+- **Buy Cooldown Multiple (`BUY_TRADE_TIMER_MULTIPLE`) - Default: 2** (available in v1.5)
+  - **Purpose**: Introduces a delay between buy orders by applying a multiplier to the trading period. This setting is designed to control the frequency of buy transactions, allowing the market conditions to stabilise between trades and giving the algorithm time to assess new data.
+  - **Impact**: The multiplier affects how long the algorithm waits before placing another buy order, preventing rapid, repetitive buying that might lead to poor market entries. By managing the trading frequency, it aims to enhance the placement of buy orders, trade effectiveness and capital efficiency.
+
+- **Sell Cooldown Multiple (`SELL_TRADE_TIMER_MULTIPLE`) - Default: 2** (available in v1.5)
+  - **Purpose**: Introduces a delay between sell orders by applying a multiplier to the trading period. This setting is designed to control the frequency of sell transactions, allowing the market conditions to stabilise between trades and giving the algorithm time to assess new data.
+  - **Impact**: The multiplier affects how long the algorithm waits before placing another sell order, preventing rapid, repetitive selling that might lead to poor market exits. By managing the trading frequency, it aims to enhance the placement of sell orders, trade effectiveness and capital efficiency.
+
+
 ## Algorithm Tuning
 
 The algorithm tuning section consists of advanced parameters for fine-tuning the trading algorithm's technical indicators and signal generation. Traders can adjust parameters such as WT channel length, RSI length, Bollinger length, and various guard settings. These settings allow traders to customise the algorithm's sensitivity to market trends, momentum, volatility, and oversold/overbought conditions. By fine-tuning these parameters, traders can optimise the algorithm's performance and adaptability to different market environments, enhancing the precision and effectiveness of their trading strategy.

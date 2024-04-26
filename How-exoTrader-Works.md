@@ -44,6 +44,8 @@ Order handling is about making your trading as efficient as possible, reducing m
 
 - **Keeping Orders Fresh**: The `ORDER_KILL` feature acts like a reset button, clearing out any pending orders at the end of your trading session to prevent them from executing at an undesirable price.
 
+- **Trade Cooldown Management**: The (`BUY_TRADE_TIMER_MULTIPLE`and `SELL_TRADE_TIMER_MULTIPLE`) settings help space out your trades. By setting these multipliers, you control how long to wait between trades, based on a multiple of the trading period. This helps avoid too many quick successive trades. (available in v1.5)
+
 ![USDCVELODROME with limit makers](https://github.com/quantatrading/Quanta-exoTrader/assets/3750100/b6f400d6-0168-4dfe-90d3-d19de91238de)
 **Example where limit makers are posted in user defined order book positions anticipating upside price moves (LIMIT MAKER #1).**
 
