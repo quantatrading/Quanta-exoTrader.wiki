@@ -1,6 +1,6 @@
 # How It Works: A Beginner's Guide to Quanta exoTrader
 
-Welcome to Quanta exoTrader. This guide aims to demystify the key features and settings of the exoTrader system, ensuring even those new to trading can understand and effectively use the algorithm.
+Welcome to Quanta exoTrader. This guide aims to detail the key features and settings of exoTrader, ensuring even those new to trading can understand and effectively use the algorithm.
 
 ## Understanding Basic Strategy Settings
 
