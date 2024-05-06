@@ -31,7 +31,7 @@ While not required, a Trading View account enhances the system's capabilities, e
 ### Can I start exoTrader with only quote balance?
 You can, but you must set `BOUGHT_PRICE` as an override on your trading pair so exoTrader knows the price the quote was acquired at AND you must start with a new state file with `IGNORE_TRADES_BEFORE` set.
 
-For example: I have 10 SOL with an average buy price of $150 - `"BOUGHT_PRICE": 150,` must be set in your overrides before you start trading. `BOUGHT_PRICE` will automatically be disabled as soon as a valid price is available at the exchange. The trading pair state file must be deleted after `IGNORE_TRADES_BEFORE`. You can do this by setting `IGNORE_TRADES_BEFORE`, stopping Gunbot core process and removing the pair state file from the root/json directory.
+For example: I have 10 SOL with an average buy price of $150 - `"BOUGHT_PRICE": 150,` must be set in your overrides before you start trading. `BOUGHT_PRICE` will automatically be disabled as soon as a valid price is available at the exchange. The trading pair state file must be removed after `IGNORE_TRADES_BEFORE`. You can do this by setting `IGNORE_TRADES_BEFORE`, stopping Gunbot core process and removing the pair state file from the root/json directory.
 
 ## Safety Features
 
