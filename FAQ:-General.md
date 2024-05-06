@@ -29,7 +29,9 @@ For day trading, shorter time frames (like 5 to 15 minutes) are preferable as th
 While not required, a Trading View account enhances the system's capabilities, enabling powerful backtesting and algorithm tuning features. Starting with a free account is sufficient.
 
 ### Can I start exoTrader with only quote balance?
-You can but you must set `BOUGHT_PRICE` as an override on your trading pair so exoTrader knows the price the quote was aquired at. For example: I have 10 SOL with an average buy price of $150 - `"BOUGHT_PRICE": 150,` must be set in your overrides before you start trading. `BOUGHT_PRICE` will automatically disabled as soon as a valid price is available at the exchange.
+You can, but you must set `BOUGHT_PRICE` as an override on your trading pair so exoTrader knows the price the quote was acquired at AND you must start with a new state file with `IGNORE_TRADES_BEFORE` set.
+
+For example: I have 10 SOL with an average buy price of $150 - `"BOUGHT_PRICE": 150`, must be set in your overrides before you start trading. `BOUGHT_PRICE` will automatically be disabled as soon as a valid price is available at the exchange. The trading pair state file must be deleted after `IGNORE_TRADES_BEFORE`. You can do this by setting `IGNORE_TRADES_BEFORE`, stopping Gunbot core process and removing the pair state file from the root/json directory.
 
 ## Safety Features
 
@@ -49,7 +51,6 @@ Enabling `BUY_BELOW_BEP` ensures that your buying orders are placed only when pr
 
 ![Example of `PARTIAL_SELL_BELOW_BEP` booking profits despite being below break-even point.](https://github.com/quantatrading/Quanta-exoTrader/assets/3750100/c99cdf73-fc67-41b9-84c7-690fae52f571)
 **Example of `PARTIAL_SELL_BELOW_BEP` booking profits despite being below break-even point.**
-
 
 ### How do I adjust the Partial Sell Ratio?
 Modify the `PARTIAL_SELL_RATIO` to set the percentage of holdings to be sold during a partial sell order. This helps manage how aggressively profits are taken from a positive trade below the break-even point.
