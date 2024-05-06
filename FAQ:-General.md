@@ -29,7 +29,7 @@ For day trading, shorter time frames (like 5 to 15 minutes) are preferable as th
 While not required, a Trading View account enhances the system's capabilities, enabling powerful backtesting and algorithm tuning features. Starting with a free account is sufficient.
 
 ### Can I start exoTrader with only quote balance?
-You can but you must set 'BOUGHT_PRICE' as an override on your trading pair so exoTrader knows the price the quote was aquired at. For example: I have 10 SOL with an average buy price of $150 - '"BOUGHT_PRICE": 150' must be set in your overrides before you start trading. 'BOUGHT_PRICE' will automatically disabled as soon as a valid price is available at the exchange.
+You can but you must set `BOUGHT_PRICE` as an override on your trading pair so exoTrader knows the price the quote was aquired at. For example: I have 10 SOL with an average buy price of $150 - `"BOUGHT_PRICE": 150,` must be set in your overrides before you start trading. `BOUGHT_PRICE` will automatically disabled as soon as a valid price is available at the exchange.
 
 ## Safety Features
 
