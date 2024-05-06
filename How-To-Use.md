@@ -14,7 +14,7 @@ The foundation of the strategy is based on the H4 SMA 200 to assess the macro tr
 
 - **Wave Core**: In a ranging market, price movements are typically less pronounced. symetric `OB_LEVEL_ONE` and `OS_LEVEL_ONE` do not need changes, the wave core will control entry and exit points.
 
-##### Guards:
+#### Guards:
 
 - **Bollinger Bands**: Disabled.
 
@@ -30,7 +30,7 @@ The foundation of the strategy is based on the H4 SMA 200 to assess the macro tr
 
 - **Wave Core**: Lowering the overbought threshold allows for early detection of potential reversals or pullbacks in a bullish market. This early warning helps in taking profits before a possible downturn.
 
-##### Guards:
+#### Guards:
 
 - **Bollinger Bands**: Wider bands accommodate the increased volatility and larger price swings typically seen in bullish conditions. This prevents the strategy from exiting positions too early during rapid price ascents.
 
@@ -46,7 +46,7 @@ The foundation of the strategy is based on the H4 SMA 200 to assess the macro tr
 
 - **Wave Core**: Raising the oversold threshold helps prevent premature buying in a bear market, where prices may continue to fall. It ensures that only deep and potentially more reliable reversals are considered for buying.
 
-##### Guards:
+#### Guards:
 
 - **Bollinger Bands**: Increasing the band width helps absorb fluctuations and avert premature sell triggers, accommodating the lower lows common in bearish trends.
 
