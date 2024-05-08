@@ -73,7 +73,7 @@ The order handling section provides configurations for managing order execution 
   - **Impact**: Setting the ask position determines the priority of sell orders relative to other orders in the order book. Higher positions increase the likelihood of order execution but may also result in higher transaction fees or slippage. Lower positions prioritise price but may experience slower order execution.
 
 - **Order Refresh Time (`ORDER_REFRESH_DELAY`) - Default: 10**
-  - **Purpose**: Specifies the duration for which open orders will remain active before being canceled and replaced, ensuring orders remain relevant to current market conditions.
+  - **Purpose**: Specifies the duration in seconds for which open orders will remain active before being canceled and replaced, ensuring orders remain relevant to current market conditions.
   - **Impact**: Adjusting the order refresh time determines how frequently open orders are updated to reflect changes in market conditions. Shorter refresh times ensure orders are responsive to price movements but may trail price. Longer refresh times reduce price trailing but may result in orders becoming less competitive over time.
 
 - **Kill Open Orders (`ORDER_KILL`) - Default: true**
