@@ -95,6 +95,14 @@ Consider the following steps to understand cycle performance:
 - Check your `DELAY` and `RATELIMIT` in Gunbot exchange settings.
 - Websockets are in beta and will help with overall refresh speed. **Do your research before activating websockets, beta can come with unintended consequences.**
 
+## Bugs & Features
+
+### How do I request a new feature?
+Features can be requested by completing the ['Feature request' report](https://github.com/quantatrading/Quanta-exoTrader/issues/new?assignees=quantatrading&labels=enhancement&projects=&template=feature-request.md&title=%5BFEATURE%5D). Please include all supporting information with a clear and concise description of what the feature is, how it would work etc.
+
+### How do I raise a bug fix?
+Bug fixes can be raised by completing the ['Bug report'](https://github.com/quantatrading/Quanta-exoTrader/issues/new?assignees=quantatrading&labels=bug&projects=&template=bug_report.md&title=%5BBUG%5D). Bug reports must contain a concise description of what the observed problem is and must also contain a safeconfig, state file (both state.json and exotrader-state.json) and logs (pm2 or whatever your favourite log capture is). **Bug reports raised without supporting information will not be progressed.**
+
 ## Legal and Regulatory
 
 ### Is Quanta exoTrader compliant with cryptocurrency trading regulations?
