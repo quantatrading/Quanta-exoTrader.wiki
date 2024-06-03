@@ -38,6 +38,10 @@ The safety settings section comprises configurations related to risk management 
   - **Purpose**: Enables or disables full sell-only mode, allowing the algorithm to sell the entire quote balance on the next sell signal.
   - **Impact**: When full sell-only mode is enabled, the algorithm sells the entire quote balance on the next sell signal, which can be beneficial during downtrending markets to liquidate positions quickly. Disabling full sell-only mode allows for standard sell orders, providing more flexibility in managing assets during varying market conditions.
 
+- **Full Sell Gain (`SELL_ALL_ASSET_GAIN`) - Default: 1** (available from v1.7)
+  - **Purpose**: Sets the minimum percentage above unit cost that the price must reach for the algorithm to execute a full sell of all quote asset.
+  - **Impact**: Specifying the Full Sell Gain allows traders to define a sell threshold ensuring that all quote assets are only sold when the price is at least the set percentage above the unit cost. This prevents selling at minimal profit or loss during volatile conditions, aiming for higher returns. For example, setting this to 2% ensures that the algorithm will create a sell floor at a minimum of 2% above the unit cost, optimising profit-taking during favorable market conditions.
+
 ## Partial Sell Settings
 
 The partial sell settings section offers parameters for fine-tuning the partial sell functionality of the strategy. Traders can enable partial sell orders below the break-even / BVWAP price and specify the ratio and gain percentage for partial sell orders. These settings allow traders to implement profit-taking strategies by gradually liquidating profitable assets while retaining exposure to potential price increases. By adjusting these parameters, traders can optimise profit-taking strategies based on market conditions and risk tolerance, maximising returns while managing downside risk.
@@ -80,11 +84,11 @@ The order handling section provides configurations for managing order execution 
   - **Purpose**: Determines whether to cancel all open orders after the signal window closes, preventing stale orders from affecting new trading cycles.
   - **Impact**: Enabling order kill ensures that open orders are canceled after the signal window closes, preventing them from being executed at outdated prices. Disabling order kill allows open orders to remain active between signal windows, potentially resulting in orders being executed at less favorable prices when the next signal window opens.
 
-- **Buy Cooldown Multiple (`BUY_TRADE_TIMER_MULTIPLE`) - Default: 2** (available in v1.5)
+- **Buy Cooldown Multiple (`BUY_TRADE_TIMER_MULTIPLE`) - Default: 2** (available from v1.5)
   - **Purpose**: Introduces a delay between buy orders by applying a multiplier to the trading period. This setting is designed to control the frequency of buy transactions, allowing the market conditions to stabilise between trades and giving the algorithm time to assess new data.
   - **Impact**: The multiplier affects how long the algorithm waits before placing another buy order, preventing rapid, repetitive buying that might lead to poor market entries. By managing the trading frequency, it aims to enhance the placement of buy orders, trade effectiveness and capital efficiency.
 
-- **Sell Cooldown Multiple (`SELL_TRADE_TIMER_MULTIPLE`) - Default: 2** (available in v1.5)
+- **Sell Cooldown Multiple (`SELL_TRADE_TIMER_MULTIPLE`) - Default: 2** (available from v1.5)
   - **Purpose**: Introduces a delay between sell orders by applying a multiplier to the trading period. This setting is designed to control the frequency of sell transactions, allowing the market conditions to stabilise between trades and giving the algorithm time to assess new data.
   - **Impact**: The multiplier affects how long the algorithm waits before placing another sell order, preventing rapid, repetitive selling that might lead to poor market exits. By managing the trading frequency, it aims to enhance the placement of sell orders, trade effectiveness and capital efficiency.
 
