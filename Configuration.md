@@ -40,7 +40,7 @@ The safety settings section comprises configurations related to risk management 
 
 - **Full Sell Gain (`SELL_ALL_ASSET_GAIN`) - Default: 1** (available from v1.7)
   - **Purpose**: Sets the minimum percentage above unit cost that the price must reach for the algorithm to execute a full sell of all quote asset.
-  - **Impact**: Specifying the Full Sell Gain allows traders to define a sell threshold ensuring that all quote assets are only sold when the price is at least the set percentage above the unit cost. This prevents selling at minimal profit or loss during volatile conditions, aiming for higher returns. For example, setting this to 2% ensures that the algorithm will create a sell floor at a minimum of 2% above the unit cost, optimising profit-taking during favorable market conditions.
+  - **Impact**: Specifying the Full Sell Gain allows traders to define a sell threshold ensuring that all quote assets are only sold when the price is at least the set percentage above the unit cost. This prevents selling at minimal profit or loss during volatile conditions, aiming for higher returns. For example, setting this to 2 ensures that the algorithm will create a sell floor at a minimum of 2% above the unit cost, optimising profit-taking during favorable market conditions.
 
 ## Partial Sell Settings
 
