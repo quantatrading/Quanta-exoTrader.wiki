@@ -40,7 +40,7 @@ Once you have your licence active, setting up exoTrader involves a few straightf
    On this screen, click on the strategy dropdown and select `quanta_exotrader`.
 
 4. **Configure exoTrader**:
-   Configure your [trading parameters](https://github.com/quantatrading/Quanta-exoTrader/wiki/4.-Configuration#quanta-exotrader-configuration-settings).
+   Configure your [trading parameters](https://github.com/quantatrading/Quanta-exoTrader/wiki/Configuration).
 
 5. **Start Trading**:
    Once everything is set up, press 'start trading'. You can change the configuration parameters at any time.
