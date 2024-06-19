@@ -158,12 +158,16 @@ The algorithm tuning section consists of advanced parameters for fine-tuning the
 The various section encompasses miscellaneous settings and options for additional customisation and functionality. Traders can enable or disable buying and selling operations, store balance information for external analysis, enable verbose mode for detailed logging, and control the display of chart shapes in the GUI. These settings provide traders with flexibility and control over various aspects of strategy execution, data analysis, and user interface preferences. By configuring these settings according to their needs and preferences, traders can tailor the strategy to their trading style and optimise their overall trading experience.
 
 - **Buy Enabled (`BUY_ENABLED`) - Default: true**
-  - **Purpose**: Allows the trader to enable or disable buying operations.
+  - **Purpose**: Allows the trader to enable or disable the algorithm from buying.
   - **Impact**: Controls whether the strategy can initiate buy orders, useful for temporarily stopping purchases during unfavorable conditions.
 
 - **Sell Enabled (`SELL_ENABLED`) - Default: true**
-  - **Purpose**: Allows the trader to enable or disable selling operations.
+  - **Purpose**: Allows the trader to enable or disable the algorithm from selling.
   - **Impact**: Controls whether the strategy can initiate sell orders, useful for temporarily stopping sales during unfavorable conditions.
+
+- **Stop After Full Sell (`STOP_AFTER_FULL_SELL`) - Default: false** (available from v1.7)
+  - **Purpose**: Enables the algorithm to stop trading once the quote balance value goes below min volume to sell.
+  - **Impact**: Enabling stop after full sell controls if the algorithm will re-enter a position once the all quote has been sold. Helpful for staying out of the market once all bags are liquidated.
 
 - **Store Balances (`BALANCE_OUTPUT`) - Default: false**
   - **Purpose**: Determines whether to store account balance information on each tick for external analysis if required.
