@@ -22,6 +22,8 @@ In trading, managing your risk is as crucial as seeking profit. exoTrader gives 
 
 - **Full Sell Gain**: `SELL_ALL_ASSET_GAIN` sets the minimum gain required for a full sell (emergency exit). It’s like setting a reserve price at an auction to ensure you only sell when the price is high enough to make your desired profit (available from v1.7).
 
+- **Dont Enter New Position**: `STOP_AFTER_FULL_SELL` is a setting that when turned on, allows the algorithm to stop further trading once all quote is sold. Useful for exiting a spot position and awaiting the traders input before continuing trading (available from v1.7).
+
 ![USDTSOL Avoiding Drawdown](https://github.com/quantatrading/Quanta-exoTrader/assets/3750100/d0f9d911-217a-40ef-ad87-8969891ba53a)
 **Example where Market Trend Awareness avoided 37% drawdown (March 2024) when price experienced heavy downside.**
 
@@ -46,7 +48,7 @@ Order handling is about making your trading as efficient as possible, reducing m
 
 - **Keeping Orders Fresh**: The `ORDER_KILL` feature acts like a reset button, clearing out any pending orders at the end of your trading session to prevent them from executing at an undesirable price.
 
-- **Trade Cooldown Management**: The (`BUY_TRADE_TIMER_MULTIPLE`and `SELL_TRADE_TIMER_MULTIPLE`) settings help space out your trades. By setting these multipliers, you control how long to wait between trades, based on a multiple of the trading period. This helps avoid too many quick successive trades. (available in v1.5)
+- **Trade Cooldown Management**: The (`BUY_TRADE_TIMER_MULTIPLE`and `SELL_TRADE_TIMER_MULTIPLE`) settings help space out your trades. By setting these multipliers, you control how long to wait between trades, based on a multiple of the trading period. This helps avoid too many quick successive trades. (available from v1.5)
 
 ![USDCVELODROME with limit makers](https://github.com/quantatrading/Quanta-exoTrader/assets/3750100/b6f400d6-0168-4dfe-90d3-d19de91238de)
 **Example where limit makers are posted in user defined order book positions anticipating upside price moves (LIMIT MAKER #1).**
