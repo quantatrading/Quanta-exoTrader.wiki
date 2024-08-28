@@ -85,6 +85,9 @@ Check the following:
 - Ensure there are no active safety settings like `TREND_PROTECTION` or `SAFE_TRADE` preventing trades under current market conditions.
 - Check your console logs for any exchange returns which typically contain codes or descriptions of why the exchange did not post your order - you can search or grep for `Posting`.
 
+![image](https://github.com/user-attachments/assets/556aad51-c0b4-416d-a68b-d35f90f14419)
+**Example of PM2 logs where `Posting` was searched for to see exoTrader posting the order and the exchange returning a descriptive error.**
+
 ### What should I do if refresh speed is slow?
 Cycle speed is complex and depends on variables such as how many pairs you are trding, how much order history do you have, what exchange delay and rate limit are you running.
 
