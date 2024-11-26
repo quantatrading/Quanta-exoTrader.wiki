@@ -17,8 +17,12 @@ Before you can start using exoTrader, ensure that you meet the following prerequ
 
 If you have the prerequisites in place, you need to obtain an exoTrader licence. Licenses can only be purchased through the Gunbot platform. Follow these steps to get started with exoTrader:
 
-1. **Visit the Gunbot Website**:
-   Pricing details along with additional information, demo site availability and purchasing etc - [visit Quanta exoTrader](https://www.gunbot.com/devcommunity/quantaexotrader/) on the Gunbot platform.
+1. **Visit the Official Gunbot Website or contact me directly**:
+   - **Gunbot platform price is $230**
+   - **Direct buy price is $200**
+
+   If you want to support Gunbot then pricing details along with additional information, demo site availability and purchasing etc - [visit Quanta exoTrader](https://www.gunbot.com/devcommunity/quantaexotrader/) on the Gunbot platform.
+   If you want to buy direct from me then please [message me on Telegram](https://t.me/FlightCommander)
 
 2. **After Purchasing the Licence**:
    All details will be included in the purchase email confirmation - please follow them for Trading View access.
