@@ -22,6 +22,7 @@ If you have the prerequisites in place, you need to obtain an exoTrader licence.
    - **Direct buy price is $200**
 
    If you want to support Gunbot then pricing details along with additional information, demo site availability and purchasing etc - [visit Quanta exoTrader](https://www.gunbot.com/devcommunity/quantaexotrader/) on the Gunbot platform.
+   
    If you want to buy direct from me then please [message me on Telegram](https://t.me/FlightCommander)
 
 2. **After Purchasing the Licence**:
