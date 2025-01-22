@@ -38,7 +38,7 @@ The safety settings section comprises configurations related to risk management 
   - **Purpose**: Enables or disables full sell-only mode, allowing the algorithm to sell the entire quote balance on the next sell signal.
   - **Impact**: When full sell-only mode is enabled, the algorithm sells the entire quote balance on the next sell signal, which can be beneficial during downtrending markets to liquidate positions quickly. Disabling full sell-only mode allows for standard sell orders, providing more flexibility in managing assets during varying market conditions.
 
-- **Maximum Position Size (Dydx Only from v29.8.4) (`MOC`) - Default: 0**
+- **Maximum Position Size (`MOC`) - Default: 0** (available from v2.4 (Dydx only)) 
   - **Purpose**: Limits the maximum position size for an asset to ensure risk management and control over exposure. If the position size exceeds the defined maximum, the algorithm will no longer add to the position.
   - **Impact**: By capping the position size, this feature prevents overexposure to a single asset, helping to maintain balanced risk in the portfolio. It ensures that no further buys occur once the maximum limit is reached, which can protect against excessive losses in volatile markets or during sharp price declines. It also helps in enforcing discipline in capital exposure.
 
@@ -72,19 +72,19 @@ The order handling section provides configurations for managing order execution 
   - **Purpose**: Determines whether to use post-only limit orders that will only execute at the limit price, providing control over the execution price.
   - **Impact**: Enabling post-only limit orders ensures that orders are posted at specific price levels, allowing traders to control the execution price and potentially reduce trading costs. Disabling post-only limit orders results in market orders, which may execute at less favorable prices but offer greater speed of execution.
 
-- **Bid Position (Buy) (Spot Only) (`BID_ORDER_BOOK_POSITION`) - Default: 2**
+- **Bid Position (Buy) (`BID_ORDER_BOOK_POSITION`) - Default: 2** (Spot Only) 
   - **Purpose**: Specifies the position of buy orders within the order book, influencing the likelihood of order execution and price impact.
   - **Impact**: Adjusting the bid position determines the priority of buy orders relative to other orders in the order book. Higher positions increase the likelihood of order execution but may also result in higher transaction fees or slippage. Lower positions prioritise price but may experience slower order execution.
 
-- **Ask Position (Sell) (Spot Only) (`ASK_ORDER_BOOK_POSITION`) - Default: 2**
+- **Ask Position (Sell) (`ASK_ORDER_BOOK_POSITION`) - Default: 2** (Spot Only) 
   - **Purpose**: Specifies the position of sell orders within the order book, affecting the speed and likelihood of order execution.
   - **Impact**: Setting the ask position determines the priority of sell orders relative to other orders in the order book. Higher positions increase the likelihood of order execution but may also result in higher transaction fees or slippage. Lower positions prioritise price but may experience slower order execution.
 
-- **Buy Slippage Percentage (Dydx Only from v29.8.4) (`BUY_SLIPPAGE_PERC`) - Default: 0.5**
+- **Buy Slippage Percentage (`BUY_SLIPPAGE_PERC`) - Default: 0.5** (available from v2.4 (Dydx only)) 
   - **Purpose**: Defines an acceptable slippage rate for a buy order posted to the ask side of the order book. It ensures flexibility in order execution by allowing the buy price to exceed the ask price by the specified percentage.
   - **Impact**: This parameter provides control over the buy execution price, enabling trades to execute more effectively in fast-moving markets. For example, if the BTC ask price is $100,000 and `BUY_SLIPPAGE_PERC` is set to `0.5`, a buy order will be posted at $100,500 (ask price + 0.5%). A higher value increases the likelihood of order execution during high volatility but also increases the cost of the trade, while a lower value ensures tighter price control but might result in missed opportunities.
 
-- **Sell Slippage Percentage (Dydx Only from v29.8.4) (`SELL_SLIPPAGE_PERC`) - Default: 0.5**
+- **Sell Slippage Percentage (`SELL_SLIPPAGE_PERC`) - Default: 0.5** (available from v2.4 (Dydx only)) 
   - **Purpose**: Defines an acceptable slippage rate for a sell order posted to the bid side of the order book. It ensures flexibility in order execution by allowing the sell price to fall below the bid price by the specified percentage.
   - **Impact**: This parameter provides control over the sell execution price, enabling trades to execute more effectively in fast-moving markets. For example, if the BTC bid price is $100,000 and `SELL_SLIPPAGE_PERC` is set to `0.5`, a sell order will be posted at $99,500 (bid price - 0.5%). A higher value increases the likelihood of order execution during high volatility but at the cost of a lower sell price, while a lower value ensures tighter price control but might result in missed opportunities.
 
