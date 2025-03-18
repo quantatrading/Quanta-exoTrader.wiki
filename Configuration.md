@@ -38,9 +38,9 @@ The safety settings section comprises configurations related to risk management 
   - **Purpose**: Enables or disables full sell-only mode, allowing the algorithm to sell the entire quote balance on the next sell signal.
   - **Impact**: When full sell-only mode is enabled, the algorithm sells the entire quote balance on the next sell signal, which can be beneficial during downtrending markets to liquidate positions quickly. Disabling full sell-only mode allows for standard sell orders, providing more flexibility in managing assets during varying market conditions.
 
-- **Maximum Position Size (`MOC`) - Default: 0** (available from v2.4 (Dydx only)) 
+- **Maximum Position Size (`MOC`) - Default: 0** (available from v2.4 - Dydx only) 
   - **Purpose**: Limits the maximum position size for an asset to ensure risk management and control over exposure. If the position size exceeds the defined maximum, the algorithm will no longer add to the position.
-  - **Impact**: By capping the position size, this feature prevents overexposure to a single asset, helping to maintain balanced risk in the portfolio. It ensures that no further buys occur once the maximum limit is reached, which can protect against excessive losses in volatile markets or during sharp price declines. It also helps in enforcing discipline in capital exposure.
+  - **Impact**: By capping the position size, this feature prevents overexposure to a single asset, helping to maintain balanced risk in the portfolio. It ensures that no further buys occur once the maximum position size of the quote asset is reached, which can protect against excessive losses in volatile markets or during sharp price declines. It also helps in enforcing discipline in capital exposure.
 
 - **Full Sell Gain (`SELL_ALL_ASSET_GAIN`) - Default: 1** (available from v1.7)
   - **Purpose**: Sets the minimum percentage above unit cost that the price must reach for the algorithm to execute a full sell of all quote asset.
