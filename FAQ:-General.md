@@ -5,7 +5,7 @@ Welcome to the comprehensive FAQ section for Quanta exoTrader. This section aims
 ## General Setup
 
 ### What is Quanta exoTrader?
-Quanta exoTrader is an advanced cryptocurrency trading algorithm designed to optimise trading through automation and detailed technical analysis, suitable for both novice and experienced traders.
+Quanta exoTrader is an advanced cryptocurrency trading algorithm designed to optimise trading through automation and detailed technical analysis, suitable for intermediate to experienced traders.
 
 ### How do I obtain a Quanta exoTrader license?
 Licenses can be obtained by joining the Quanta channel through the Gunbot telegram group. There, you can also engage with a community of traders, get real-time assistance and share trading parameters with other Quanta exoTrader users.
@@ -15,7 +15,7 @@ You will need:
 - A computer or VPS/VDS with Windows 10/11, macOS, or Linux.
 - A stable internet connection.
 - An exchange account on a platform supported by Gunbot with API trading enabled.
-- Basic knowledge of cryptocurrency trading and risk management.
+- Intermediate to advanced knowledge of cryptocurrency trading and risk management.
 
 ## Configuration and Customisation
 
@@ -31,7 +31,7 @@ While not required, a Trading View account enhances the system's capabilities, e
 ### Can I start exoTrader with only quote balance?
 You can, but you must set `BOUGHT_PRICE` as an override on your trading pair so exoTrader knows the price the quote was acquired at AND you must start with a new state file with `IGNORE_TRADES_BEFORE` set.
 
-For example: I have 10 SOL with an average buy price of $150 - `"BOUGHT_PRICE": 150,` must be set in your overrides before you start trading. `BOUGHT_PRICE` will automatically be disabled as soon as a valid price is available at the exchange. The trading pair state file must be removed after `IGNORE_TRADES_BEFORE`. You can do this by setting `IGNORE_TRADES_BEFORE`, stopping Gunbot core process and removing the pair state file from the root/json directory.
+For example: I have 10 SOL with an average buy price of $150 - `"BOUGHT_PRICE": 150,` must be set in your overrides before you start trading. `BOUGHT_PRICE` will automatically be disabled as soon as a valid price is available at the exchange. The trading pair state file must be removed after `IGNORE_TRADES_BEFORE`. You can do this by setting `IGNORE_TRADES_BEFORE`, stopping Gunbot core process and removing the pair state file from the root/json and root/json/backup directory.
 
 ## Safety Features
 
@@ -89,7 +89,7 @@ Check the following:
 **Example of PM2 logs where `Posting` was searched for to see exoTrader posting the order and the exchange returning a descriptive error.**
 
 ### What should I do if refresh speed is slow?
-Cycle speed is complex and depends on variables such as how many pairs you are trding, how much order history do you have, what exchange delay and rate limit are you running.
+Cycle speed is complex and depends on variables such as how many pairs you are trading, how much order history do you have, what exchange delay and rate limit are you running.
 
 Consider the following steps to understand cycle performance:
 
