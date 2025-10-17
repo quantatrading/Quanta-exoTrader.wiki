@@ -5,3 +5,5 @@ Given the dynamic nature of the digital currency market, speed and trading accur
 Alongside the Quanta exoTrader algorithm on Gunbot, the package also comes with a Trading View Visualisation, Tuning and Backtesting indicator. Settings in this wiki apply to both Gunbot and Trading View where applicable.
 
 **Quanta exoTrader is licensed for use on the Gunbot crypto trading platform.**
+
+[Wiki](https://www.quantatrading.co.uk/docs/Quanta-exoTrader/Home)
